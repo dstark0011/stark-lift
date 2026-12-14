@@ -1,0 +1,23 @@
+{
+  "appId": "uk.stark.lift",
+  "appName": "Stark Lift",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0f0f10"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "backgroundColor": "#0f0f10",
+      "showSpinner": false
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon",
+      "iconColor": "#2f8cff"
+    },
+    "SystemBars": {
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
+}
